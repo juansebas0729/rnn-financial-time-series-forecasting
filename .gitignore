@@ -1,0 +1,37 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+
+# Local data files
+*.csv
+*.xlsx
+*.xls
+
+# Model files and checkpoints
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.ckpt
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# VS Code settings
+.vscode/
